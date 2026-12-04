@@ -1,8 +1,7 @@
 import { LuDot } from "react-icons/lu";
 const DashHead = ({head,quote}) => {
   return (
-    <div className="flex justify-between items-center gap-2 p-2 mx-4">
-      <div >
+<div className="flex justify-between items-center gap-2 p-2 w-full min-w-0">      <div >
         <h1 className="text-black font-bold text-2xl">{head}</h1>
         <p className="text-gray-500">{quote}</p>
       </div>

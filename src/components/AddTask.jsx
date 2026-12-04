@@ -47,6 +47,7 @@ const AddTask = (props) => {
               onChange={(e) => setTit(e.target.value)}
               value={tit}
               placeholder="Enter task title"
+              maxLength={80}
               className="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm placeholder:text-slate-400 focus:outline-none focus:border-indigo-500 focus:ring-1 focus:ring-indigo-500 transition-all"
             />
           </div>
@@ -59,6 +60,7 @@ const AddTask = (props) => {
               rows={4}
               onChange={(e) => setDes(e.target.value)}
               value={des}
+              maxLength={800}
               placeholder="Describe what needs to be done..."
               className="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm placeholder:text-slate-400 focus:outline-none focus:border-indigo-500 focus:ring-1 focus:ring-indigo-500 transition-all resize-none"
             />

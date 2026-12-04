@@ -10,8 +10,8 @@ const TaskCardT = ({ task, setTasks }) => {
     setTasks((p) => p.filter((t) => t.id !== id));
   };
   return (
-    <div className="bg-white p-6 flex flex-col gap-4 items-start rounded-2xl">
-      <h1 className="font-bold text-xl ">{title}</h1>
+    <div className="bg-white p-4 sm:p-6 flex flex-col gap-4 items-start rounded-2xl w-full min-w-0">
+      <h1 className="font-bold text-lg sm:text-xl w-full min-w-0 wrap-anywhere">{title}</h1>
       <div
         className={
           completed
@@ -20,9 +20,9 @@ const TaskCardT = ({ task, setTasks }) => {
         }
       >
         <h3 className="font-semibold">{completed ? "Completed" : "Pending"}</h3>
-      </div>
-      <p className="text-gray-400">{description}</p>
-      <div className="flex justify-between items-center w-full mt-2">
+      </div >
+      <p className="text-gray-400 w-full min-w-0 line-clamp-3 wrap-anywhere">{description}</p>
+      <div className="flex flex-wrap justify-between items-center gap-2 w-full mt-2">
         <Link
           to={`/tasks/${id}`}
           className="p-2 bg-indigo-100 text-indigo-600 rounded-2xl font-semibold"
